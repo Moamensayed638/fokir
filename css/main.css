@@ -1,0 +1,977 @@
+* , ::after , ::before
+{
+    box-sizing: border-box;
+}
+body
+{
+    margin: 0;
+}
+
+.clear-fix
+{
+    clear: both;
+}
+.container
+{
+    width: 90%;
+    margin: auto;
+}
+
+
+
+
+/* header section  */
+.header
+{
+    background-image: url(../image/images/hero\ img.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    position: relative;
+}
+.header .opacity
+{
+    position: absolute;
+    background-color:rgba(0, 0, 0, 0.813) ;
+    top: 0;
+    bottom:  0;
+    left: 0;
+    right: 0;
+}
+
+.header .nevber
+{
+    
+    background-color: #333;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99999999999999999999;
+    
+}
+
+.header .nevber .logo 
+{
+    float: left;
+    padding-top: 10px;
+    padding-left: 50px;
+    font-size: 32px;
+    font-weight: 600;
+    font-family: Roboto, sans-serif;
+
+
+} 
+.nevber .logo a
+{
+    color:rgb(255, 48, 91) ;
+    text-decoration: none;
+}
+
+
+.nevber .content ul
+{
+    float: right;
+    list-style: none;
+    padding-right: 50px;
+}
+.nevber .content li{
+    display: inline-block;
+    padding: 5px 10px;
+
+}
+.nevber .content .one a 
+{
+    color:rgb(255, 48, 91) ;
+}
+.nevber .content ul a
+{
+    text-decoration: none;
+    color: white;
+}
+.nevber .content ul a:hover
+{
+    color:rgb(255, 48, 91) ;
+}
+
+
+.header .header-content
+{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    z-index: 99999;
+}
+.header .header-content h3
+{
+
+    color: aliceblue;
+    font-weight: 600;
+    font-size: 24px;
+    text-align: center;
+    font-family: 'Source Sans Pro', sans-serif;
+    
+    
+}
+.header .header-content h1
+{
+    color: rgb(255, 48, 91);
+    font-size: 60px;
+    font-weight: 700;
+    font-style: normal;
+    font-family: "Source Sans Pro", sans-serif;
+    margin: 15px 0;
+}
+.header .header-content p
+{
+    text-align: center;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 300;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+
+
+
+
+
+
+
+
+/* about section */
+.about
+{
+    padding: 70px 0;
+}
+.about .container
+{
+    width: 70%;
+    margin: auto;
+}
+/* عملت دا عشان hover  
+overflow: hidden;اتحكم فيها  سعت ادي 
+
+وعملت منها الفريم برضو
+
+*/
+.about .about-image .about-box
+{
+    position: relative;
+    top: 30px;
+    left: 30px;
+    overflow: hidden;
+}
+
+.about .about-image {
+    float: left;
+    width: 35%;
+    border: 8px solid #555;
+    
+    
+}
+
+.about .about-image img {
+    width: 100%;
+    display: block;
+    position: relative;
+    z-index: 2;   
+    border-radius: 5px;
+}
+
+.about-box .opacity {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+    opacity: 0;
+    transform: translateY(100%);
+    transition: all 0.5s ease 0s;
+    z-index: 3;   
+}
+
+.about-box:hover .opacity {
+    opacity: 1;
+    transform: translateY(0);
+    
+}
+.about-box .opacity .icons 
+{
+    text-align: center;
+    position: relative;
+    
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    
+}
+.about-box .opacity .icons a
+{
+    padding: 0 5px;
+    color: #f7f7f7;
+    
+}
+.about-box .opacity .icons a:hover
+{
+    color: #ff305b;
+}
+
+
+.about .about-content
+{
+    float: right;
+    width: 60%;
+    padding-left: 50px;
+
+}
+.about .about-content h2
+{
+    padding-left: 8px;
+    font-size: 34px;
+    margin: 0;
+    position: relative;
+}
+.about .about-content h2::before
+{
+    content: "";
+    width: 5px;
+    height: 20px;
+    background-color: rgb(255, 0, 0);
+    position: absolute;
+    top: 50%;
+    left: -3px;
+    transform: translateY(-50% );
+
+}
+.about .about-content p
+{
+    color: #555;
+    border-bottom: 1px dashed #555;
+    padding-bottom: 20px;
+}
+
+.about .about-content .about-lists ul
+{
+    list-style: none;
+    padding: 0;
+    
+}
+.about .about-content .about-lists ul li
+{
+    padding: 10px 0;
+    color: #555;
+}
+.about .about-content .about-lists ul li a
+{
+    text-decoration: none;
+    color: #555;
+}
+.about .about-content .about-lists span
+{
+    font-weight:bold ;
+    color: #000000;
+}
+.about .about-content .about-lists .left-list
+{
+    width: 50%;
+    float: left;
+}
+.about .about-content .about-lists .right-list
+{
+    width: 50%;
+    float: right;
+}
+.button { display: flex; gap: 5px; margin: 0; padding: 0; } .button .button1 { background-color:rgb(255, 48, 91); font-size: 1em; cursor: pointer; border: none; border-radius: 5px; } .button .button1 a { text-decoration: none; border-radius: 4px; color: #fff; display: inline-block; margin-right: 10px; padding: 10px 24px; } .button1:hover { background-color: rgb(255, 30, 30); } .button .button2 { background-color:rgb(255, 48, 91); color: #ffffff; padding: 10px 30px; margin: 0 10px; font-size: 1em; cursor: pointer; border: none; border-radius: 5px; } .button2:hover { background-color: rgb(255, 30, 30); }
+
+
+
+
+
+
+
+
+
+/* home section */
+.home
+{
+    background-color: #ececec;
+    padding: 70px 0;
+
+}
+.h2-wrapper
+{
+    position: relative;
+}
+.services h2
+{
+    text-align: center;
+    padding-bottom: 30px;
+    font-size: 30px;
+    font-weight: 800;
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 30px;
+    position: relative;
+}
+.h2-wrapper::before
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 80px;
+    height: 0.5px;
+    position: absolute;
+    top: 65px;
+    left: 47%;
+}
+.services h2::before
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 80px;
+    height: 0.5px;
+    position: absolute;
+    bottom: 7%;
+    left: 47%;
+
+}
+
+.services h2::after
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 170px;
+    height: 1px;
+    position: absolute;
+    top: 100%;
+    left: 43%;
+    
+}
+
+.home .container .item
+{
+    width: 25%;
+    float: left;
+    text-align: center;
+}
+.item:hover
+{
+    background-color: #fff;
+
+}
+.item i
+{
+    font-size: 32px;
+    color: crimson;
+    padding-top: 20px;
+}
+.item:hover i
+{
+    transform: scale(1.2);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Portfolio section */
+
+.Portfolio
+{
+    margin-bottom: 70px;
+    position: relative;
+}
+.Portfolio .text 
+{
+    text-align: center;
+}
+.Portfolio .text  h2
+{
+    margin: 60px 0;
+    font-size: 30px;
+    font-weight: 800;
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 30px;
+    position: relative;
+
+}
+.text::before
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 80px;
+    height: 0.5px;
+    position: absolute;
+    top: 45px;
+    left: 47%;
+}
+ .text h2::before
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 160px;
+    height: 1px;
+    position: absolute;
+    top: 50px;
+    left: 44%;
+
+}
+
+.text h2::after
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width:80px;
+    height: 0.5px;
+    position: absolute;
+    top: 55px;
+    left: 47%;
+    
+}
+
+.Portfolio .text .Portfolio-menu
+{
+    margin-bottom: 50px;
+}
+
+.Portfolio .text button.active
+{
+    border: medium none;
+    color: red;
+    padding: 3px 12px;
+}
+
+.Portfolio .text button
+{
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+/* 
+امسك item
+اديها width  
+float وoverflow يخفي 
+position reletive
+*/
+.box .itemm
+{
+    
+    width: 33.3333%;
+    float: left;
+    position: relative;
+    overflow: hidden;
+}
+/* inner
+هنا  اللي بديلو 
+ hoverعشان يعملي المسافه اللي بين الصور من  غير م تاثر عليها سعت اعمل margin
+  */
+.box .itemm .inner
+{
+    margin: 10px;
+    background-color: aqua;
+    position: relative;
+
+}
+
+
+.box .inner img
+{
+    width: 100%;
+    display: block;/* تشيل المسافه اللي تحت  الصوره */
+    position: relative;
+
+}
+
+.box .inner .caption0
+{
+    
+    position: absolute;
+    top: 0;
+    bottom:  0;
+    left: 0;
+    right: 0;
+    background-color:transparent;
+    transition:transform 0.4s ease  ;
+}
+.box .inner:hover .caption0
+{
+    background-color: rgba(0, 0, 0,0.5);
+}
+
+
+
+
+
+
+
+
+
+/* nums section */
+.nums
+{
+    background-color: rgb(241, 241, 241);
+}
+.nums .num 
+{
+    width: 25%;
+    float: left;
+    text-align: center;
+    margin:  70px 0;
+}
+.nums .num span
+{
+    display:block;
+    padding-top: 10px;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 29px;
+}
+
+
+
+
+
+
+
+
+
+
+/* Client section */
+.Client
+{
+    position: relative;
+    padding-bottom: 70px;
+}
+.Client .line h2
+{
+    text-align: center;
+    padding: 50px 0;
+    font-size: 30px;
+    font-weight: 800;
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 30px;
+    position: relative;
+}
+.line::before
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 80px;
+    height: 0.5px;
+    position: absolute;
+    top: 93px;
+    left: 47%;
+}
+.Client .line h2::before
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 160px;
+    height: 0.8px;
+    position: absolute;
+    bottom: 32px;
+    left: 44%;
+
+}
+
+.Client .line h2::after
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width:80px;
+    height: 0.5px;
+    position: absolute;
+    bottom: 27px;
+    left: 47%;
+    
+}
+.feedback-box
+{
+    background-image: linear-gradient( 135deg , rgb(223, 23, 23) 17% , #F1F1F1 17%) ;
+    width: 60%;
+    margin: 40px auto;
+    padding: 20px;
+    
+
+
+}
+.feedback-box .feedback-image
+{
+    width: 20%;
+    float: left;
+    border-radius: 50%;
+    
+}
+.feedback-box .feedback-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.feedback-box .feedback-content
+{
+    width: 80%;
+    float: right;
+    padding-left: 50px;
+}
+.feedback-box .feedback-content span a
+{
+    text-decoration: none;
+    color: #555555;
+}
+.feedback-box .stars {
+    color: #f1c40f;   
+    font-size: 18px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* blog section */
+.blog
+{
+    background-color: rgb(241, 241, 241);
+    padding: 70px 0 50px;
+    display: block;
+}
+
+.blog .tit
+{
+    position: relative;
+}
+.blog .tit::before
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 80px;
+    height: 0.5px;
+    position: absolute;
+    top: 37px;
+    left: 47%;
+}
+.blog .tit h2
+{
+    text-align: center;
+    padding-bottom: 30px ;
+    font-size: 32px;
+    font-weight: 700;
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 30px;
+    position: relative;
+
+}
+
+.blog .tit h2::before
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 160px;
+    height: 0.8px;
+    position: absolute;
+    bottom: 16px;
+    left: 44%;
+
+}
+
+.blog .tit h2::after
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width:80px;
+    height: 0.5px;
+    position: absolute;
+    bottom: 10px;
+    left: 47%;
+    
+}
+.blog .post
+{
+    width: 33.333%;
+    float: left;
+    padding: 10px;
+    
+}
+.blog .post .inner
+{
+    background-color:#ffffff;
+}
+.blog .post .inner a img
+{
+    width: 100%;
+
+}
+
+.blog .post .blog-content
+{
+    padding: 12px;
+}
+.blog .post .blog-content p
+{
+    
+    line-height: 1.6;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.blog .post  a
+{
+    text-decoration: none;
+    color: #000000;
+}
+.blog .post a:hover
+{
+    color: rgb(213, 25, 25);
+}
+.blog .post a iframe
+{
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Contact-Us section */
+.Contact-Us
+{
+    text-align: center;
+    padding-bottom: 30px ;
+    font-size: 24px;
+    font-weight: 800;
+    font-family: "Source Sans Pro", sans-serif;
+    position: relative;
+}
+
+.Contact-Us::before
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 80px;
+    height: 0.5px;
+    position: absolute;
+    top: 60px;
+    left: 47%;
+}
+
+.Contact-Us h2
+{
+    position: relative;
+}
+.Contact-Us h2::before
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width: 160px;
+    height: 0.8px;
+    position: absolute;
+    top: 63px;
+    left: 44%;
+
+}
+
+.Contact-Us h2::after
+{
+    content: "";
+    background-color: rgb(223, 23, 23);
+    width:80px;
+    height: 0.5px;
+    position: absolute;
+    top: 68px;
+    left: 47%;
+    
+}
+
+.form
+{
+    margin: auto;
+    width: 600px;
+    height: 300px;
+        color: rgb(85, 85, 85);
+}
+.form input
+{
+    margin-top: 30px;
+    margin-right:30px ;
+    width: 40%;
+    padding: 10px 12px;
+    
+}
+
+.form .subject
+{
+    width: 90%;
+    padding: 10px 12px;
+    margin-bottom: 40px;
+    
+}
+.form .textarea
+{
+    width: 90%;
+    padding: 10px 12px;
+
+}
+.form .button
+{
+    background-color: rgb(255, 48, 91);
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+    border-color: rgb(255, 48, 91);
+    width: 180px;
+    cursor: not-allowed;
+    
+}
+.form .button:hover
+{
+    background-color: rgb(263, 36, 3);
+    color: rgb(255, 255, 255);
+    border-color: rgb(255, 48, 91);
+}
+
+
+
+
+
+
+
+/* end section */
+.end
+{
+    background-color: rgb(51, 51, 51);
+    margin-top: 100px;
+    padding: 50px 0;
+    color: #fff;
+    text-align: center;
+}
+.end a
+{
+    color:rgb(255, 48, 91);
+    text-decoration:none ;
+}
+.end a:hover
+{
+    text-decoration:underline ;
+}
+.end .icons i
+{
+    margin: 0 10px;
+    font-size: 15px;
+    color: #fff;
+    background-color: transparent;
+
+}
+.end .icons i:hover
+{
+    color:rgb(255, 48, 91) ;
+}
+
+
+
+
+
+
+@media screen and (max-width:750px) {
+    
+    
+    .header .header-content h3
+    {
+        font-size: 22px;
+        color: #ffffff;
+        font-weight: 600;
+        margin-bottom: 10px;
+        line-height: 1.1;
+    }
+    .header .header-content h1
+    {
+        color: #ff305b;
+        font-size: 38px;
+        font-weight: bold;
+        text-transform: uppercase;
+        margin: 0 0 10px 0;
+    }
+
+    .nevber .content li{
+        
+        padding: 0 5px;
+        padding-top: 15px;
+    }
+    .home .container .item 
+    {
+        width: 100%;
+    }
+    .container
+    {
+        width: 80%;
+        margin: auto;
+        
+    }
+    .box .itemm
+    {
+        width: 100%;
+    }
+    .nums .num 
+    {
+        width: 100%;
+    }
+    .blog .post
+    {
+        width: 100%;
+        padding: 20px;
+    }
+}
+@media screen and (min-width:640px) {
+    
+}
+@media screen and (min-width:768px) {
+    
+}
+@media screen and (min-width:1024px) {
+    
+}
+@media screen and (min-width:1280px) {
+    
+}
+@media screen and (min-width:1536px) {
+    
+}
+
+
+
+
+
+
+
+
+ 
